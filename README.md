@@ -1,16 +1,14 @@
-## Hi there 👋
+Hi, I'm Vipin Kumar Yadav 👋
 
-<!--
-**vipin-oves/vipin-oves** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Java Backend Developer · 5+ years · Delhi NCR, India
 
-Here are some ideas to get you started:
+I build backend services and integrations with Java and Spring Boot. I'm currently a Senior Software Developer at Anaptyss, working on HubSpot automation and Python AI backends.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Tech I work with
+Backend: Java, Spring Boot, REST APIs, Python
+Data: MySQL
+Integrations: HubSpot CRM APIs
+Frontend: Angular, TypeScript
+Connect
+
+LinkedIn · Email
